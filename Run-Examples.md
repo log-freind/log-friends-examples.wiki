@@ -10,7 +10,7 @@ export LOGFRIENDS_INGEST_URL=http://localhost:8082/ingest
 ## Run With Console
 
 ```bash
-cd /Users/choeseonghyeon/Desktop/log-friends/log-friends-examples
+cd path/to/log-friends/log-friends-examples
 LOGFRIENDS_WORKER_ID=order-service-local-1 \
 LOGFRIENDS_INGEST_URL=http://localhost:8082/ingest \
 ./gradlew bootRun --args='--server.port=8081'
